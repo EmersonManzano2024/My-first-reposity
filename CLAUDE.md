@@ -30,6 +30,13 @@ Flujos completos (skills) en `.claude/skills/`:
 4. Si falta un dato (fecha, cuenta, producto), pregunta una sola vez y sigue.
 5. Al terminar una tarea, dime en 3 líneas: qué se hizo, qué quedó pendiente, qué necesito aprobar.
 
+## Notion: dónde se guarda todo
+- Centro de operaciones: https://app.notion.com/p/4325ab6a2b4b81f6b0c3c33e4093a9b4
+- **Tareas** → base existente "Tareas de Enfoque" (`collection://4295ab6a-2b4b-80c6-b481-000be23cb8a3`). Columnas: Tarea, Estado (Por hacer / Terminado), Prioridad, Área, Fecha de sesión, Tiempo estimado (min), Resultado esperado, Notas.
+- **Ideas** → `collection://4325ab6a-2b4b-816f-bba2-000b98e73a77`. Columnas: Idea, Estado, Hook, Por qué puede funcionar, Referencia, Red, Área, Prioridad.
+- **Contenido** → `collection://4325ab6a-2b4b-8117-be5a-000beb35c724`. Columnas: Video, Estado (Guion → Por grabar → En edición → Listo para publicar → Publicado), Guion, Enlace del video, Redes, Fecha de publicación, Créditos gastados, Vistas 48h, Área, Notas.
+- **Reportes** (reunión semanal, reportes diarios) → subpáginas del Centro de operaciones.
+
 ## Herramientas conectadas
 - **Notion**: agenda, tareas, base de ideas y guiones.
 - **vidIQ**: investigación YouTube/TikTok/Instagram, generación de video, voz, música, miniaturas y publicación en redes.

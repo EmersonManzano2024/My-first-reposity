@@ -17,5 +17,5 @@ Top 5 ideas, cada una con:
 - Hook sugerido (primeros 2 segundos)
 - Video de referencia (enlace)
 
-Guarda las ideas en la base "Ideas" de Notion si existe (pregunta antes de crearla).
+Guarda las ideas en la base "Ideas" de Notion (ver CLAUDE.md) con Estado "Nueva".
 Usa solo herramientas de lectura/análisis que no gasten créditos altos; si alguna cuesta créditos, avisa antes.
