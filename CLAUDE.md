@@ -37,6 +37,13 @@ Flujos completos (skills) en `.claude/skills/`:
 - **Contenido** → `collection://4325ab6a-2b4b-8117-be5a-000beb35c724`. Columnas: Video, Estado (Guion → Por grabar → En edición → Listo para publicar → Publicado), Guion, Enlace del video, Redes, Fecha de publicación, Créditos gastados, Vistas 48h, Área, Notas.
 - **Reportes** (reunión semanal, reportes diarios) → subpáginas del Centro de operaciones.
 
+## Redes conectadas a vidIQ (para publicar)
+- **TikTok:** "Electrosorios | Tecnología" (cuenta del negocio).
+- **Instagram:** @emer_manzano1 (cuenta personal de Emerson).
+- **Facebook:** no conectado (Facebook no comparte la página con vidIQ). Los Reels de Instagram se pueden compartir solos a la página.
+- **YouTube:** no se usa por ahora.
+Antes de publicar, confirma siempre en qué cuenta va cada video.
+
 ## Herramientas conectadas
 - **Notion**: agenda, tareas, base de ideas y guiones.
 - **vidIQ**: investigación YouTube/TikTok/Instagram, generación de video, voz, música, miniaturas y publicación en redes.
