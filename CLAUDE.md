@@ -39,7 +39,7 @@ Flujos completos (skills) en `.claude/skills/`:
 
 ## Redes conectadas a vidIQ (para publicar)
 - **TikTok:** "Electrosorios | Tecnología" (cuenta del negocio).
-- **Instagram:** @emer_manzano1 (cuenta personal de Emerson).
+- **Instagram:** @electrosorios_503 (cuenta del negocio).
 - **Facebook:** no conectado (Facebook no comparte la página con vidIQ). Los Reels de Instagram se pueden compartir solos a la página.
 - **YouTube:** no se usa por ahora.
 Antes de publicar, confirma siempre en qué cuenta va cada video.
