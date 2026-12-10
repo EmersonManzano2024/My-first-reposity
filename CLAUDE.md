@@ -37,6 +37,10 @@ Flujos completos (skills) en `.claude/skills/`:
 - **Contenido** → `collection://4325ab6a-2b4b-8117-be5a-000beb35c724`. Columnas: Video, Estado (Guion → Por grabar → En edición → Listo para publicar → Publicado), Guion, Enlace del video, Redes, Fecha de publicación, Créditos gastados, Vistas 48h, Área, Notas.
 - **Reportes** (reunión semanal, reportes diarios) → subpáginas del Centro de operaciones.
 
+## Ventas de Oriana
+- Emerson sube cada noche (antes de las 12) el Excel de Oriana a la carpeta de Google Drive **"Ventas Oriana"** (id `1pBTtzOKEg5okb6VWQDd6fUmNSPHVJUtf`). Si no está ahí, buscar en Gmail un correo con asunto "Ventas Oriana".
+- El reporte de ventas corre a las 12:15 am y analiza el día que acaba de cerrar (Meta reinicia su día a medianoche).
+
 ## Redes conectadas a vidIQ (para publicar)
 - **TikTok:** "Electrosorios | Tecnología" (cuenta del negocio).
 - **Instagram:** @electrosorios_503 (cuenta del negocio).
