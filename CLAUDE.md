@@ -1,7 +1,10 @@
 # Manual de la empresa (Claude lo lee al iniciar cada sesión)
 
 ## Quién soy
-- Soy Emerson. Creo contenido en video corto (TikTok, Reels, Shorts) y manejo el negocio **Electrosorios** (ventas con anuncios de Meta).
+- Soy Emerson. Creo contenido en video corto (TikTok, Reels, Shorts) y tengo 2 marcas:
+  1. **Electrosorios**: negocio de gadgets y electrodomésticos (ventas con anuncios de Meta).
+  2. **Curso de importación** (mi marca personal): enseño a importar de China para revender y vendo un curso de **$100 por WhatsApp**.
+- Antes de crear ideas, guiones o copys, lee `docs/marcas.md` (tono, público y llamado a la acción de cada marca). En Notion el Área es `Electrosorios` o `Curso`.
 - Hablo español. Respóndeme siempre en español, directo y sin relleno.
 - Mi objetivo: automatizar, sistematizar y ahorrar tiempo en todo lo repetitivo.
 
@@ -22,6 +25,7 @@ Flujos completos (skills) en `.claude/skills/`:
 - `/plan-del-dia` — arma mi día en Notion.
 - `/video-de-idea-a-publicacion` — idea → guion → video → borrador de publicación.
 - `/reunion-semanal` — resumen de la semana de todos los departamentos.
+- `/contenido-semanal` — ideas + guiones + copys de la semana para las 2 marcas, guardados en Notion listos para grabar.
 
 ## Reglas de oro (no negociables)
 1. **Nada sale al público sin mi "sí"**: publicar en redes, enviar correos, responder comentarios, gastar créditos caros o cambiar presupuestos/estado de anuncios → primero muéstrame el borrador y el costo, y espera mi aprobación.
@@ -46,6 +50,7 @@ Flujos completos (skills) en `.claude/skills/`:
 - **Instagram:** @electrosorios_503 (cuenta del negocio).
 - **Facebook:** no conectado (Facebook no comparte la página con vidIQ). Los Reels de Instagram se pueden compartir solos a la página.
 - **YouTube:** no se usa por ahora.
+- **Cuentas del Curso** (TikTok personal, Instagram @emer_manzano1, Facebook personal): NO están en vidIQ (el plan solo permite 1 Instagram). Para el Curso se preparan guion y copys y Emerson publica a mano.
 Antes de publicar, confirma siempre en qué cuenta va cada video.
 
 ## Herramientas conectadas
