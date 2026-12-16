@@ -45,6 +45,11 @@ Flujos completos (skills) en `.claude/skills/`:
 - Emerson sube cada noche (antes de las 12) el Excel de Oriana a la carpeta de Google Drive **"Ventas Oriana"** (id `1pBTtzOKEg5okb6VWQDd6fUmNSPHVJUtf`). Si no está ahí, buscar en Gmail un correo con asunto "Ventas Oriana".
 - El reporte de ventas corre a las 12:15 am y analiza el día que acaba de cerrar (Meta reinicia su día a medianoche).
 
+## Videos para anuncios (Meta)
+- Carpeta de Drive **"Videos para anuncios"** (id `1D-E2nVY_ROG1fSbx0TIq-2TN219Fpan3`), con una subcarpeta por producto (ej. "Reflector Solar", id `1yy-TZd8RO8exwrfJ3rF2SKr1VKce8d2u`).
+- Todo video que se use en anuncios se guarda primero ahí. Claude lo baja de Drive, lo sube a la cuenta de anuncios y arma la campaña en borrador.
+- Los anuncios hechos desde publicaciones de la página no dejan sacar el archivo del video: por eso la carpeta es obligatoria.
+
 ## Redes conectadas a vidIQ (para publicar)
 - **TikTok:** "Electrosorios | Tecnología" (cuenta del negocio).
 - **Instagram:** @electrosorios_503 (cuenta del negocio).
