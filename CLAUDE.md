@@ -25,6 +25,7 @@ Flujos completos (skills) en `.claude/skills/`:
 - `/plan-del-dia` — arma mi día en Notion.
 - `/video-de-idea-a-publicacion` — idea → guion → video → borrador de publicación.
 - `/reunion-semanal` — resumen de la semana de todos los departamentos.
+- `/campana-ventas-meta` — pasa un producto de mensajes a campaña de ventas web (videos ganadores + copys + Shopify), en borrador.
 - `/contenido-semanal` — ideas + guiones + copys de la semana para las 2 marcas, guardados en Notion listos para grabar.
 
 ## Reglas de oro (no negociables)
