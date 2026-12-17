@@ -27,6 +27,8 @@ Nada se publica sin el "sí" de Emerson: todo queda en BORRADOR.
   5. `ads_get_ad_videos` hasta `video_status = ready`.
 
 ## 4. Precio y tienda
+- Revisar cuadro por cuadro cada video (ffmpeg, 6 frames): que el precio pegado en el video sea el mismo del bot de Oriana, la web y el copy, y que NO aparezcan logos, direcciones o precios de otras tiendas (ya pasó: videos con "Tecnoval Guayaquil" e "IMProtextil $10"). Esos no se usan.
+- Si el precio del video quedó viejo: tapar la franja con ffmpeg (drawbox amarillo + drawtext negro con el precio nuevo), gratis, y volver a subir.
 - El precio de la web tiene que ser el MISMO que dicen el video y el copy. Cambiarlo con `productVariantsBulkUpdate` (cargar antes la skill admin-graphql de Shopify).
 - Si el copy promete "2 por $X", hace falta un descuento automático en Shopify (preguntar a Emerson fecha de inicio/fin antes de crearlo).
 - Pago contra entrega debe estar activo, si no, nadie puede comprar.
