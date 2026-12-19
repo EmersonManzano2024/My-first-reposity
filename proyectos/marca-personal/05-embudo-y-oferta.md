@@ -23,7 +23,7 @@ OFERTA (1 de cada 5 videos y en el live)
 | Etapa | Producto | Precio | Estado |
 |---|---|---|---|
 | Ahora | **Curso de importación de China** | $100 | Ya existe. Se vende por WhatsApp. |
-| Mes 1 | **Guía gratis: "Plantilla para cerrar ventas por WhatsApp"** | Gratis | Por crear (Claude te la arma). |
+| Mes 1 | **Guía gratis: "Plantilla para cerrar ventas por WhatsApp"** | Gratis | ✅ Lista: `guia-whatsapp/Plantilla-ventas-WhatsApp-Emerson.pdf` (6 páginas) y en Drive. |
 | Mes 2–3 | **Servicio "te armo tu campaña de Meta" o "tu tienda en Shopify"** | [DATO: precio] | Probar con 3 clientes primero. |
 | Mes 3–6 | **Curso de ventas y anuncios** (lo que ya hacés en Electrosorios) | [DATO: precio] | Lanzar cuando la gente lo pida en comentarios. |
 
@@ -39,7 +39,7 @@ OFERTA (1 de cada 5 videos y en el live)
 
 ## Mensaje de respuesta (para copiar)
 ```
-¡Hola! Gracias por comentar 🙌 Aquí te dejo la guía que te prometí: [LINK]
+¡Hola! Gracias por comentar 🙌 Aquí te dejo la guía que te prometí: [LINK DE DRIVE O EL PDF ADJUNTO]
 Si tenés un negocio o querés empezar uno, contame qué vendés y te doy un consejo rápido.
 ```
 

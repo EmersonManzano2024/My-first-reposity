@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>La plantilla para cerrar ventas por WhatsApp</title>
+<style>
+  @page { size: 148mm 210mm; margin: 0; }
+  :root { --y: #FFD400; --k: #111111; --g: #6B6B6B; --l: #F4F4F1; --wa: #DCF8C6; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Inter", "Noto Color Emoji", sans-serif; color: var(--k); font-size: 9.6pt; line-height: 1.45; }
+  .page { width: 148mm; height: 210mm; padding: 14mm 12mm 12mm; position: relative; page-break-after: always; overflow: hidden; }
+  .page:last-child { page-break-after: auto; }
+  .foot { position: absolute; bottom: 7mm; left: 12mm; right: 12mm; display: flex; justify-content: space-between; font-size: 7pt; color: var(--g); }
+  h1 { font-family: "Inter Display", "Inter", sans-serif; font-weight: 800; font-size: 25pt; line-height: 1.05; margin: 0 0 4mm; letter-spacing: -0.5px; }
+  h2 { font-family: "Inter Display", "Inter", sans-serif; font-weight: 800; font-size: 16pt; line-height: 1.1; margin: 0 0 1.5mm; letter-spacing: -0.3px; }
+  .kicker { display: inline-block; background: var(--y); font-weight: 800; font-size: 7.5pt; letter-spacing: 1px; text-transform: uppercase; padding: 1mm 2.5mm; margin-bottom: 3mm; }
+  .lead { color: var(--g); margin: 0 0 5mm; }
+  p { margin: 0 0 2.5mm; }
+  b { font-weight: 700; }
+  /* cover */
+  .cover { background: var(--k); color: #fff; padding: 18mm 13mm; }
+  .cover h1 { color: #fff; font-size: 33pt; margin-top: 18mm; }
+  .cover h1 span { background: var(--y); color: var(--k); padding: 0 2mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .cover .sub { font-size: 12pt; color: #DADADA; margin: 6mm 0 0; max-width: 108mm; }
+  .cover .who { position: absolute; bottom: 18mm; left: 13mm; right: 13mm; border-top: 1px solid #333; padding-top: 5mm; }
+  .cover .who b { font-size: 12pt; color: #fff; display: block; }
+  .cover .who span { color: var(--y); font-size: 9pt; }
+  .cover .tag { color: var(--y); font-weight: 800; letter-spacing: 1.5px; font-size: 8pt; text-transform: uppercase; }
+  /* blocks */
+  .rule { display: flex; gap: 3mm; margin-bottom: 3.2mm; }
+  .num { flex: 0 0 8mm; height: 8mm; background: var(--y); font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 11pt; }
+  .rule div p { margin: 0; }
+  .rule .t { font-weight: 700; }
+  .msg { background: var(--wa); border-radius: 3mm 3mm 3mm 0.6mm; padding: 2.6mm 3.2mm; margin: 1.5mm 0 3.5mm; font-size: 9.2pt; white-space: pre-line; position: relative; }
+  .msg .lbl { display: block; font-size: 6.8pt; font-weight: 800; letter-spacing: .8px; text-transform: uppercase; color: #3d7a2c; margin-bottom: 1mm; white-space: normal; }
+  .step { font-weight: 800; font-size: 10.5pt; margin: 3mm 0 0; }
+  .step span { background: var(--k); color: var(--y); padding: .4mm 2mm; margin-right: 1.5mm; font-size: 8.5pt; }
+  .why { color: var(--g); font-size: 8.4pt; margin: -2mm 0 3mm; }
+  .obj { margin-bottom: 2.8mm; }
+  .obj .q { font-weight: 800; font-size: 10pt; }
+  .box { background: var(--l); padding: 3.5mm 4mm; margin: 3mm 0; border-left: 2mm solid var(--y); }
+  .bad { display: flex; gap: 2.5mm; margin-bottom: 1.6mm; }
+  .bad .x { flex: 0 0 6mm; height: 6mm; border-radius: 50%; background: #E5484D; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 9pt; }
+  .check { display: flex; gap: 2.5mm; margin-bottom: 2.2mm; }
+  .check .c { flex: 0 0 4.5mm; height: 4.5mm; border: 1.6px solid var(--k); margin-top: .5mm; }
+  .cta { background: var(--k); color: #fff; padding: 4mm 5mm; margin-top: 3mm; }
+  .cta b { color: var(--y); }
+  .cta .big { font-family: "Inter Display", "Inter", sans-serif; font-size: 14pt; font-weight: 800; line-height: 1.15; margin-bottom: 2mm; color: #fff; }
+  .fill { background: #fff3a8; padding: 0 1mm; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<!-- 1. PORTADA -->
+<section class="page cover">
+  <div class="tag">Guía gratis · Ventas por WhatsApp</div>
+  <h1>La plantilla para <span>cerrar ventas</span> por WhatsApp</h1>
+  <p class="sub">Los mensajes exactos, paso a paso, que usamos en mi tienda para pasar de "¿precio?" a "mándamelo". Copiá, pegá y adaptá a tu producto.</p>
+  <div class="who">
+    <b>Emerson | Ventas y negocios 🇸🇻</b>
+    <span>Números, no cuentos.</span>
+  </div>
+</section>
+
+<!-- 2. REGLAS -->
+<section class="page">
+  <div class="kicker">Antes de escribir</div>
+  <h2>Las 5 reglas que deciden si te compran</h2>
+  <p class="lead">El cliente que te escribe ya está interesado. Si no compra, casi siempre es por cómo le respondiste.</p>
+
+  <div class="rule"><div class="num">1</div><div><p class="t">Respondé rápido.</p><p>El cliente que escribe está con el cel en la mano <b>ahora</b>. Cada minuto que pasa se enfría, y le escribe a otro vendedor.</p></div></div>
+  <div class="rule"><div class="num">2</div><div><p class="t">Dale el precio en el primer mensaje.</p><p>Esconder el precio para "enganchar" se siente a trampa. Precio claro + por qué vale la pena.</p></div></div>
+  <div class="rule"><div class="num">3</div><div><p class="t">Una pregunta por mensaje.</p><p>Si mandás tres preguntas juntas, te contestan una o ninguna. Guialo paso a paso.</p></div></div>
+  <div class="rule"><div class="num">4</div><div><p class="t">Quitale el miedo antes de que lo diga.</p><p>Su miedo número uno es que lo estafen. Pago contra entrega, fotos reales y garantía lo resuelven.</p></div></div>
+  <div class="rule"><div class="num">5</div><div><p class="t">Terminá cada mensaje pidiendo un paso.</p><p>Nunca termines con "cualquier cosa me avisás". Terminá con una pregunta que lo acerque a la compra.</p></div></div>
+
+  <div class="box"><b>La estructura completa:</b> Bienvenida → Precio y beneficio → Pregunta de cierre → Datos de envío → Confirmación → Seguimiento. Son 6 mensajes y están en las páginas que siguen.</div>
+  <div class="foot"><span>Emerson | Ventas y negocios</span><span>2</span></div>
+</section>
+
+<!-- 3. FLUJO 1-3 -->
+<section class="page">
+  <div class="kicker">La plantilla · Parte 1</div>
+  <h2>De "hola" a "lo quiero"</h2>
+  <p class="lead">Lo que está <span class="fill">resaltado</span> lo cambiás por los datos de tu producto.</p>
+
+  <p class="step"><span>PASO 1</span>Bienvenida</p>
+  <div class="msg"><span class="lbl">Copiá este mensaje</span>¡Hola! 👋 Gracias por escribirnos. Sí tenemos disponible el <span class="fill">nombre del producto</span>.
+¿Para qué lo vas a usar? Así te digo si es el indicado para vos.</div>
+  <p class="why">Por qué funciona: una pregunta fácil lo hace responder y ya está conversando con vos, no solo "viendo precios".</p>
+
+  <p class="step"><span>PASO 2</span>Precio + beneficio + promo</p>
+  <div class="msg"><span class="lbl">Copiá este mensaje</span>¡Perfecto para eso! 🙌 Te cuento:
+✅ <span class="fill">beneficio principal</span>
+✅ <span class="fill">segundo beneficio</span>
+💲 Precio: <span class="fill">$__</span> · Promo: <b>2 por <span class="fill">$__</span></b>
+🚚 Envío a todo El Salvador y <b>pagás al recibir</b>.</div>
+  <p class="why">Por qué funciona: precio claro, beneficios en lugar de especificaciones, y una promo de 2 que sube el valor de cada pedido.</p>
+
+  <p class="step"><span>PASO 3</span>Pregunta de cierre (opción A o B)</p>
+  <div class="msg"><span class="lbl">Copiá este mensaje</span>¿Te lo mandamos <b>1</b> o aprovechás la promo de <b>2</b>? 😉</div>
+  <p class="why">Por qué funciona: no le preguntás <i>si</i> quiere comprar, sino <i>cuántos</i>. Las dos respuestas son una venta.</p>
+  <div class="foot"><span>Emerson | Ventas y negocios</span><span>3</span></div>
+</section>
+
+<!-- 4. FLUJO 4-6 -->
+<section class="page">
+  <div class="kicker">La plantilla · Parte 2</div>
+  <h2>De "lo quiero" a "ya me llegó"</h2>
+  <p class="lead">Aquí es donde muchos pierden la venta: pidiendo datos de forma desordenada o sin confirmar.</p>
+
+  <p class="step"><span>PASO 4</span>Datos de envío (todo en un mensaje)</p>
+  <div class="msg"><span class="lbl">Copiá este mensaje</span>¡Excelente elección! 🎉 Para enviártelo, mandame:
+1️⃣ Nombre completo
+2️⃣ Número de teléfono
+3️⃣ Dirección exacta y un punto de referencia
+4️⃣ Municipio y departamento</div>
+
+  <p class="step"><span>PASO 5</span>Confirmación del pedido</p>
+  <div class="msg"><span class="lbl">Copiá este mensaje</span>¡Listo, <span class="fill">nombre</span>! ✅ Tu pedido queda así:
+📦 <span class="fill">cantidad y producto</span>
+💲 Total: <span class="fill">$__</span> (pagás al recibir)
+📅 Llega: <span class="fill">día de entrega</span>
+Te avisamos cuando vaya en camino. ¡Gracias por tu compra! 🙌</div>
+  <p class="why">Por qué funciona: el cliente ve todo por escrito. Menos errores, menos pedidos cancelados y más confianza.</p>
+
+  <p class="step"><span>PASO 6</span>Después de la entrega</p>
+  <div class="msg"><span class="lbl">Copiá este mensaje</span>¡Hola, <span class="fill">nombre</span>! ¿Qué tal te pareció tu <span class="fill">producto</span>? 😊
+Si te gustó, ¿me ayudás con una foto o un audio contándome? Me ayuda un montón.</div>
+  <p class="why">Por qué funciona: cada foto o audio de un cliente feliz es prueba social para tus próximos anuncios y estados.</p>
+  <div class="foot"><span>Emerson | Ventas y negocios</span><span>4</span></div>
+</section>
+
+<!-- 5. OBJECIONES -->
+<section class="page">
+  <div class="kicker">Cuando dicen que no</div>
+  <h2>Respuestas a las 5 objeciones de siempre</h2>
+  <p class="lead">Una objeción no es un "no": es una duda que no le resolviste.</p>
+
+  <div class="obj"><p class="q">"Está caro"</p>
+  <div class="msg">Te entiendo 🙌 Por eso tenemos la promo de 2 por <span class="fill">$__</span>: te sale a <span class="fill">$__</span> cada uno. Y pagás hasta que lo tenés en la mano. ¿Te lo aparto?</div></div>
+
+  <div class="obj"><p class="q">"Lo pienso y te aviso"</p>
+  <div class="msg">¡Claro, sin presión! 🙌 Para ayudarte a decidir: ¿qué es lo que te hace pensarlo, el precio o alguna duda del producto?</div></div>
+
+  <div class="obj"><p class="q">"¿Y si me estafan?" / "¿Es confiable?"</p>
+  <div class="msg">Es lo más normal preguntarlo 💯 Por eso no te pedimos ni un centavo antes: <b>pagás cuando lo recibís y lo revisás</b>. Te mando fotos reales del producto 👇</div></div>
+
+  <div class="obj"><p class="q">"¿Cuándo me llega?"</p>
+  <div class="msg">Si lo confirmás hoy, te llega <span class="fill">día</span>. ¿Te lo dejo programado para ese día?</div></div>
+
+  <div class="obj"><p class="q">Solo preguntó el precio y desapareció</p>
+  <div class="msg"><span class="lbl">Mandalo al día siguiente</span>¡Hola! 👋 Te escribo porque ayer preguntaste por el <span class="fill">producto</span>. Todavía tengo la promo de 2 por <span class="fill">$__</span>. ¿Te lo mando?</div></div>
+  <div class="foot"><span>Emerson | Ventas y negocios</span><span>5</span></div>
+</section>
+
+<!-- 6. ERRORES + CHECKLIST + CTA -->
+<section class="page">
+  <div class="kicker">Para no perder ventas</div>
+  <h2>5 errores que matan la venta</h2>
+  <div class="bad"><div class="x">✕</div><p><b>Contestar con "info por inbox"</b> o "precio por privado". Ya está en tu privado.</p></div>
+  <div class="bad"><div class="x">✕</div><p><b>Mandar audios largos.</b> Mucha gente no puede escucharlos en el trabajo o en el bus.</p></div>
+  <div class="bad"><div class="x">✕</div><p><b>Discutir con el cliente</b> cuando dice que está caro. Explicá el valor y ofrecé la promo.</p></div>
+  <div class="bad"><div class="x">✕</div><p><b>No dar seguimiento.</b> Muchas ventas se cierran en el segundo mensaje, no en el primero.</p></div>
+  <div class="bad"><div class="x">✕</div><p><b>Responder horas después.</b> Si no podés estar pegado al cel, usá respuestas rápidas guardadas o un bot.</p></div>
+
+  <div class="box">
+    <b>Checklist para hoy</b>
+    <div class="check" style="margin-top:2mm"><div class="c"></div><p>Guardé los 6 mensajes como respuestas rápidas en WhatsApp Business.</p></div>
+    <div class="check"><div class="c"></div><p>Armé mi promo de 2 unidades.</p></div>
+    <div class="check"><div class="c"></div><p>Tengo fotos reales de mi producto listas para mandar.</p></div>
+    <div class="check"><div class="c"></div><p>Agendé el seguimiento de los que no respondieron.</p></div>
+  </div>
+
+  <div class="cta">
+    <div class="big">¿Querés saber de dónde sacar productos que se vendan así?</div>
+    <p style="margin:0">Enseño a importar de China para revender en El Salvador, con el mismo método que uso en mi tienda. Escribime <b>CURSO</b> y te explico todo. Y seguime: cada semana subo más plantillas y números reales.</p>
+  </div>
+  <div class="foot"><span>Emerson | Ventas y negocios</span><span>6</span></div>
+</section>
+
+</body>
+</html>
