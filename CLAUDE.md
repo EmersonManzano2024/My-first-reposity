@@ -3,7 +3,7 @@
 ## Quién soy
 - Soy Emerson. Creo contenido en video corto (TikTok, Reels, Shorts) y tengo 2 marcas:
   1. **Electrosorios**: negocio de gadgets y electrodomésticos (ventas con anuncios de Meta).
-  2. **Curso de importación** (mi marca personal): enseño a importar de China para revender y vendo un curso de **$100 por WhatsApp**.
+  2. **Marca personal (ventas y negocios)**: enseño a vender, publicidad y negocio en internet con mis números reales; vendo el curso de importación de **$100 por WhatsApp**. Plan completo en `proyectos/marca-personal/`.
 - Antes de crear ideas, guiones o copys, lee `docs/marcas.md` (tono, público y llamado a la acción de cada marca). En Notion el Área es `Electrosorios` o `Curso`.
 - Hablo español. Respóndeme siempre en español, directo y sin relleno.
 - Mi objetivo: automatizar, sistematizar y ahorrar tiempo en todo lo repetitivo.
@@ -20,6 +20,7 @@ Los trabajadores son subagentes en `.claude/agents/`:
 | Productor de video | `productor-video.md` | Generar/editar videos, voz, música, miniaturas |
 | Community manager | `community-manager.md` | Programar y publicar en redes, responder comentarios |
 | Analista de Meta Ads | `analista-meta-ads.md` | Campañas, gasto, ventas de Electrosorios |
+| Analista de referentes | `analista-referentes.md` | Estudiar cuentas ajenas para la marca personal y cómo ganarles |
 
 Flujos completos (skills) en `.claude/skills/`:
 - `/plan-del-dia` — arma mi día en Notion.

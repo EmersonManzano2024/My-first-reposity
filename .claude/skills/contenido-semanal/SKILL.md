@@ -1,6 +1,6 @@
 ---
 name: contenido-semanal
-description: Arma el paquete de contenido de la semana para las 2 marcas de Emerson (Electrosorios y el Curso de importación) — ideas, guiones listos para grabar y copys por red — y lo guarda en Notion. Úsalo cuando diga "contenido de la semana", "paquete semanal", "qué grabo esta semana" o /contenido-semanal.
+description: Arma el paquete de contenido de la semana para las 2 marcas de Emerson (Electrosorios y la marca personal de ventas y negocios) — ideas, guiones listos para grabar y copys por red — y lo guarda en Notion. Úsalo cuando diga "contenido de la semana", "paquete semanal", "qué grabo esta semana" o /contenido-semanal.
 ---
 
 # Paquete semanal de contenido
@@ -17,16 +17,16 @@ Antes de empezar, lee `docs/marcas.md` (tono, público, pilares y llamado a la a
 ## Paso 2 — Ideas nuevas (investigador-tendencias)
 Usa solo herramientas de vidIQ que no gasten créditos o casi nada (outliers, búsqueda en TikTok/Instagram, sonidos en tendencia).
 - **Electrosorios:** 5 ideas (gadgets/electrodomésticos, subastas en buses, producto en acción).
-- **Curso:** 5 ideas (importar de China, emprendimiento, reventa en El Salvador), respetando la regla 80/20 de `docs/marcas.md`.
+- **Curso (marca personal de ventas y negocios):** 6 guiones, uno por serie fija (lunes a sábado), siguiendo `proyectos/marca-personal/04-pilares-series-y-comunidad.md`, el banco de ideas `06-banco-de-ideas.md` y la regla 4 a 1 de `docs/marcas.md`. Marcá cada idea usada en el banco.
 Guarda las 10 en **Ideas** con Estado "Nueva", Área (`Electrosorios` o `Curso`), Hook, Por qué puede funcionar (dato concreto), Referencia, Red y Prioridad.
 
-## Paso 3 — Elegir 3 + 3
-De cada marca elige las 3 mejores, con esta mezcla:
+## Paso 3 — Elegir 3 + 6
+Elige los videos de cada marca, con esta mezcla:
 - Electrosorios: 1 subasta en bus + 1 producto en acción + 1 libre (oferta, cliente o tienda).
-- Curso: 2 de valor (paso a paso, números reales, errores) + 1 de venta del curso.
+- Curso (marca personal): 6, uno por serie fija (lunes Números, martes Negocio con $___, miércoles tutorial, jueves Te arreglo tu negocio, viernes Error, sábado humor). Uno de los 6 vende el curso (regla 4 a 1).
 
 ## Paso 4 — Guiones (guionista)
-Para cada uno de los 6 videos:
+Para cada uno de los 9 videos:
 - 3 opciones de hook (0-2 s).
 - Guion en tabla: Tiempo | Lo que se dice | Lo que se ve (B-roll, texto en pantalla).
 - Cierre con UN solo llamado a la acción de esa marca.

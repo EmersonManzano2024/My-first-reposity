@@ -29,28 +29,31 @@ En Notion, el campo **Área** dice de qué marca es: `Electrosorios` o `Curso`.
 
 ---
 
-## 2. Curso de importación (marca personal de Emerson, "Noah Curso")
-- **Qué es:** Emerson enseña a **importar de China para revender** en El Salvador. Vende un **curso de $100**.
-- **Cómo se compra:** **por WhatsApp**: la persona escribe, Emerson le explica y paga por transferencia.
-- **Cuentas:** TikTok personal (importación), Instagram @emer_manzano1 y Facebook personal. (No están conectadas a vidIQ: los guiones y copys se preparan aquí y Emerson publica a mano.)
-- **Público:** personas en El Salvador que quieren empezar un negocio de reventa sin experiencia, con poco capital, y les da miedo que los estafen o que la aduana les cobre de más.
-- **Tono:** de tú a tú, salvadoreño con voseo, como un amigo que ya lo hizo y te enseña. Seguro pero sin prometer riqueza rápida. Números concretos siempre que se pueda.
-- **Prueba real:** Electrosorios es la prueba de que el método funciona (productos importados que se venden todos los días). Úsalo como ejemplo sin convertir el video en anuncio de la tienda.
-- **Llamado a la acción:**
-  - Videos de valor: "Seguime para la parte 2" o "Comentá CHINA y te mando la guía".
-  - Videos de venta: "Escribime 'CURSO' al WhatsApp (link en mi perfil) y te explico todo".
-- **Hashtags base:** #ImportarDeChina #EmprendimientoSV #ElSalvador #Reventa + 1-2 del tema.
+## 2. Marca personal de Emerson: ventas y negocios (Área `Curso` en Notion)
+> Plan completo en `proyectos/marca-personal/` (leer `03-posicionamiento-y-marca.md` y `04-pilares-series-y-comunidad.md` antes de escribir).
+- **Promesa (una sola):** "Te enseño a vender de verdad, con los números reales de mi negocio."
+- **Qué es:** Emerson enseña ventas, publicidad en Meta, negocio en internet (Marketplace, Shopify, WhatsApp, IA) y negocios con poco dinero. Electrosorios es la prueba en vivo.
+- **Productos:** curso de **importación de China a $100** (se vende por WhatsApp; la persona escribe, Emerson explica y paga por transferencia). Después vendrán servicios y un curso de ventas (ver `05-embudo-y-oferta.md`).
+- **Cuentas:** TikTok personal, Instagram @emer_manzano1 y Facebook personal. No están en vidIQ: los guiones y copys se preparan aquí y Emerson publica a mano.
+- **Público:** 18 a 35 años, El Salvador y Centroamérica. (A) quiere empezar con $50–300 y le da miedo perder; (B) ya vende por WhatsApp o Marketplace pero vende poco.
+- **Tono:** de tú a tú, voseo salvadoreño, directo, con humor; operador, no gurú. Frase de marca: "Números, no cuentos."
+- **Llamado a la acción (uno por video, con palabra clave):** "Comentá VENDER y te paso mi plantilla de WhatsApp" · "Comentá CHINA" (curso) · "Comentá ARREGLAME con tu @" (serie del jueves).
+- **Hashtags base:** #VentasSV #EmprendimientoSV #ElSalvador #Negocios + 1-2 del tema.
 
-### Pilares de contenido (regla 80/20: 4 de valor por 1 de venta)
-| Pilar | Ejemplos de temas |
-|---|---|
-| **Paso a paso** | Cómo encontrar proveedor confiable; cómo pedir muestras; cómo calcular el costo real (producto + envío + impuestos) |
-| **Números reales** | "Lo compré a $X en China y lo vendo a $Y aquí": desglose honesto de la ganancia |
-| **Errores y mitos** | Errores que hacen perder dinero al importar por primera vez; "¿necesito mucho capital?" |
-| **Detrás de cámaras** | Abrir un pedido que llegó; revisar calidad; ir a recoger a la consolidadora |
-| **Venta del curso** | Qué incluye el curso, a quién le sirve y a quién no, resultados de alumnos |
+### Pilares (regla 4 a 1: 4 de valor por 1 de venta)
+| Pilar | % | Ejemplos |
+|---|---|---|
+| Vendé más | 25% | Cerrar por WhatsApp, objeciones, promos 2x, fotos |
+| Publicidad que vende | 25% | Meta Ads con números reales de Electrosorios |
+| Tu negocio en internet | 20% | Marketplace, Shopify, bot de WhatsApp, IA |
+| Negocios con poco dinero | 15% | "Negocio con $___", importar de China (curso) |
+| Detrás de Electrosorios | 15% | Historia, errores, días buenos y malos |
+
+### Series fijas
+Lunes "Números, no cuentos" · Martes "Negocio con $___ #N" · Miércoles tutorial en pantalla · Jueves "Te arreglo tu negocio" · Viernes "Error que me costó dinero" · Sábado humor/tendencia.
 
 ### Reglas para este contenido
-- No inventes cifras de aduana, tarifas ni resultados de alumnos: si no hay dato real de Emerson, deja `[DATO: ___]` para que él lo complete.
-- No prometas ganancias garantizadas.
+- No inventes cifras de aduana, tarifas, ventas ni resultados de alumnos: si no hay dato real, deja `[DATO: ___]`.
+- No prometas ganancias garantizadas ni uses hooks engañosos ("lo borro en 24 horas").
+- Nunca muestres datos de clientes ni proveedores.
 - Cada video enseña UNA sola cosa.
