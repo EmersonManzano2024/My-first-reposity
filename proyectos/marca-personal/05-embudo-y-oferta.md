@@ -39,7 +39,7 @@ OFERTA (1 de cada 5 videos y en el live)
 
 ## Mensaje de respuesta (para copiar)
 ```
-¡Hola! Gracias por comentar 🙌 Aquí te dejo la guía que te prometí: [LINK DE DRIVE O EL PDF ADJUNTO]
+¡Hola! Gracias por comentar 🙌 Aquí te dejo la guía que te prometí: https://drive.google.com/file/d/1fMlwxouhDy1tsym9DLg-zHZHutsvY_6Y/view
 Si tenés un negocio o querés empezar uno, contame qué vendés y te doy un consejo rápido.
 ```
 
